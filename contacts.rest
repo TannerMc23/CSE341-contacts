@@ -1,0 +1,13 @@
+GET http://localhost:8080/contacts
+
+###
+
+GET http://localhost:8080/contacts/6a47b74535e7b66121fe9b6c
+
+###
+
+GET https://cse341-contacts-ps1d.onrender.com/contacts
+
+###
+
+GET https://cse341-contacts-ps1d.onrender.com/contacts/6a47b74535e7b66121fe9b6c
