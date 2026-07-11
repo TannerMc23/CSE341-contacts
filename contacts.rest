@@ -11,3 +11,42 @@ GET https://cse341-contacts-ps1d.onrender.com/contacts
 ###
 
 GET https://cse341-contacts-ps1d.onrender.com/contacts/6a47b74535e7b66121fe9b6c
+
+### Variables — change baseUrl to your Render URL when testing the deployed API
+@baseUrl = http://localhost:8080
+
+### GET all contacts
+GET {{baseUrl}}/contacts
+
+### GET single contact by id
+# Replace the id below with a real _id from your database
+GET {{baseUrl}}/contacts/6a51a09e9dcbe7a67323fd49
+
+### POST create a new contact
+POST {{baseUrl}}/contacts
+Content-Type: application/json
+
+{
+  "firstName": "Jane",
+  "lastName": "Doe",
+  "email": "jane.doe@example.com",
+  "favoriteColor": "blue",
+  "birthday": "1990-05-14"
+}
+
+### PUT update a contact
+# Replace the id below with a real _id from your database
+PUT {{baseUrl}}/contacts/6a51a09e9dcbe7a67323fd49
+Content-Type: application/json
+
+{
+  "firstName": "Jane",
+  "lastName": "Smith",
+  "email": "jane.smith@example.com",
+  "favoriteColor": "green",
+  "birthday": "1990-05-14"
+}
+
+### DELETE a contact
+# Replace the id below with a real _id from your database
+DELETE {{baseUrl}}/contacts/6a51a09e9dcbe7a67323fd49
