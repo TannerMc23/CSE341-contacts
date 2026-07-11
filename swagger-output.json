@@ -8,7 +8,7 @@
   "host": "https://cse341-contacts-ps1d.onrender.com",
   "basePath": "/",
   "schemes": [
-    "http"
+    "https"
   ],
   "paths": {
     "/": {

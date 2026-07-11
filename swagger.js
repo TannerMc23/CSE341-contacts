@@ -6,7 +6,7 @@ const doc = {
     description: 'API for storing and retrieving contact information'
   },
   host: 'https://cse341-contacts-ps1d.onrender.com',
-  schemes: ['http']
+  schemes: ['https']
 };
 
 const outputFile = './swagger-output.json';
