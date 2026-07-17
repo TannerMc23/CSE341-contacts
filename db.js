@@ -1,15 +1,13 @@
-const { MongoClient } = require('mongodb');
+const mongoose = require('mongoose');
 require('dotenv').config();
 
-const client = new MongoClient(process.env.MONGO_URI);
-let db;
-
 const connectDB = async () => {
-  if (db) return db;
-  await client.connect();
-  db = client.db('contactsDB');
+  if (mongoose.connection.readyState === 1) return mongoose.connection;
+  await mongoose.connect(process.env.MONGO_URI, {
+    dbName: 'contactsDB'
+  });
   console.log('Connected to MongoDB');
-  return db;
+  return mongoose.connection;
 };
 
 module.exports = connectDB;
